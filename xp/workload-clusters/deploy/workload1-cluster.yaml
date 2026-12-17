@@ -10,14 +10,14 @@ spec:
   workSpaceName: workspace-1 #validate
   nkpVersion: v2.19.1 # update when needed
   pc:
-    key: 'nx2Tech278!' #MODIFY_THIS
-    ipAddress: 10.38.197.7 #MODIFY_THIS
-    clusterName: PHX-POC197 #MODIFY_THIS
-    subnetName: secondary-PHX-POC197 #MODIFY_THIS
+    key: 'nx2Tech158!' #MODIFY_THIS
+    ipAddress: 10.38.83.7 #MODIFY_THIS
+    clusterName: PHX-POC083 #MODIFY_THIS
+    subnetName: secondary-PHX-POC083 #MODIFY_THIS
   loadBalancer:
-    start: 10.38.197.141 #MODIFY_THIS
-    end: 10.38.197.149 #MODIFY_THIS
-    vip: 10.38.197.140 #MODIFY_THIS
+    vip: 10.42.83.140 #MODIFY_THIS
+    start: 10.42.83.141 #MODIFY_THIS
+    end: 10.42.83.149 #MODIFY_THIS
   nkpImageName: nkp-ubuntu-24.04-release-cis-1.36.2-20261026153223.qcow2 #MODIFY_THIS
   k8sVersion: v1.36.2 #MODIFY_THIS
-  pubKey: "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHjzE7K28nhhpm/AK0DRvLGCphXKvz7pc7AvOuqM6d8n nutanix@ubuntu" #MODIFY_THIS
+  pubKey: "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMH1JTBSwb1/7ankMJ52evw+D4lz8vduKDGAuZNNz2Rc nutanix@ubuntu" #MODIFY_THIS
