@@ -11,7 +11,7 @@ spec:
   nkpVersion: v2.19.1 # update when needed
   pc:
     key: 'nx2Tech158!' #MODIFY_THIS
-    ipAddress: 10.38.83.7 #MODIFY_THIS
+    ipAddress: 10.42.83.7 #MODIFY_THIS
     clusterName: PHX-POC083 #MODIFY_THIS
     subnetName: secondary-PHX-POC083 #MODIFY_THIS
   loadBalancer:
