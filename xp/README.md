@@ -115,9 +115,9 @@ Do the following to create a workload cluster
         - Add to kubeconfig
             - `KUBECONFIG=~/.kube/config:~/.kube/ws-1-workload-1.conf kubectl config view --flatten > /tmp/merged-config && mv /tmp/merged-config ~/.kube/config`
 mv ~/.kube/config.merged ~/.kube/config
-        -  Switch kubectl context to the workload cluster
-        - `kubectl --kubeconfig ~/.kube/workload-1.conf get constrainttemplates`
-        - `kubectl --kubeconfig ~/.kube/workload-1.conf get k8sdisallowlatesttag`
+        -  Switch kubectl context to the workload cluster `kx [context-name]`
+        - `kubectl get constrainttemplates`
+        - `kubectl get k8sdisallowlatesttag`
     - Try to run a pod on the new workload cluster with the latest tag
         - Look at policies/test/nginx-pod.yaml and make sure the correct image is being used, initially we want to use the one with the latest tag
         - Run the pod `kubectl apply -f policies/test/nginx-pod.yaml` It should fail a policy error.
